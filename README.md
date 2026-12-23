@@ -17,6 +17,12 @@ I’m studying **Computer Science and Engineering at Brainware University** (B.T
 <a href="https://github.com/OriginLab-dev/Unit-Converter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/unit-converter-dark.svg"><img src="./assets/unit-converter.svg" width="360" alt="Unit Converter — I built this desktop app independently. Temperature needs its own formulas because converting between scales shifts the zero point. Python · CustomTkinter. Open repository."></picture></a>
 </p>
 
+### [Linkory Cloud](https://github.com/OriginLab-dev/linkory) · Retail checkout and inventory
+
+What happens if a shop loses its connection during a sale? Linkory queues the sale on the device. When the connection returns, the app retries with the same request ID to prevent duplicate invoices. If stock has changed, the cashier can review the cart.
+
+[Try Linkory](https://linkory-wmue.onrender.com/) · [Explore the source](https://github.com/OriginLab-dev/linkory) · [Read the offline queue](https://github.com/OriginLab-dev/linkory/blob/main/frontend/src/offline-sales.ts)
+
 ### Inside the code
 
 - **[AirScope](https://github.com/OriginLab-dev/airscope-backend/blob/main/aqi.test.js#L18-L25)** · What happens when a sensor misses an hour? In this test, 16 distinct hours give an AQI of 50. Remove one hour and the API calculation returns `null`. Repeating a single reading 24 times also fails the coverage check.
