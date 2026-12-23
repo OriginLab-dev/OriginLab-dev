@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 32" width="90" height="32" role="img" aria-label="Node.js">
+  <title>Node.js</title>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x=".5" y=".5" width="89" height="31" rx="7" fill="#152435" stroke="#425365"/>
+    <rect x="4" y="4" width="24" height="24" rx="5" fill="#135740"/>
+    <g transform="translate(16 16)"><path fill="none" stroke="#e9fff2" stroke-width="1.6" d="M0 -9 8 -4.5V4.5L0 9 -8 4.5V-4.5Z M-3 4V-3L3 3V-4"/></g>
+    <text x="34" y="20.5" font-weight="600" font-size="13" fill="#f6f9fc">Node.js</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 32" width="77" height="32" role="img" aria-label="React">
+  <title>React</title>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x=".5" y=".5" width="76" height="31" rx="7" fill="#152435" stroke="#425365"/>
+    <rect x="4" y="4" width="24" height="24" rx="5" fill="#123444"/>
+    <g transform="translate(16 16)"><g fill="none" stroke="#73e1ff" stroke-width="1.4"><ellipse rx="10" ry="4"/><ellipse rx="10" ry="4" transform="rotate(60)"/><ellipse rx="10" ry="4" transform="rotate(120)"/></g><circle r="1.8" fill="#73e1ff"/></g>
+    <text x="34" y="20.5" font-weight="600" font-size="13" fill="#f6f9fc">React</text>
+  </g>
+</svg>

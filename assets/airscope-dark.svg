@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 161" width="360" height="161" role="img" aria-label="AirScope">
+  <title>AirScope</title>
+  <g font-family="Arial, Helvetica, sans-serif">
+  <rect x="0.75" y="0.75" width="358.5" height="159.5" rx="9" fill="#151b23" stroke="#384453" stroke-width="1.5"/>
+  <g fill="none" stroke="#50e3ce" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(17 17) scale(.9)"><path d="M2 8h8a3 3 0 1 0-3-3M2 12h17a3 3 0 1 0-3-3M2 16h11a3 3 0 1 1-3 3"/></g>
+    <path d="M327 34l14-14m-12 0h12v12"/>
+  </g>
+  <text x="47" y="34" fill="#50e3ce" font-size="18" font-weight="700">AirScope</text>
+  <g fill="#ebf1f5" font-size="15">
+    <text x="18" y="61">I worked on the dashboard and API with AI</text>
+    <text x="18" y="82">assistance. The app flags missing readings</text>
+    <text x="18" y="103">so a gap in the data never looks like clean air.</text>
+  </g>
+  <path d="M18 119H342" stroke="#384453"/>
+  <text x="18" y="143" font-size="13" fill="#b4c1cd" letter-spacing="0.3">Next.js · Express · MySQL</text>
+  </g>
+</svg>
