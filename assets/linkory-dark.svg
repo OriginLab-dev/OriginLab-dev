@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 161" width="360" height="161" role="img" aria-label="Linkory Cloud">
+  <title>Linkory Cloud</title>
+  <g font-family="Arial, Helvetica, sans-serif">
+  <rect x="0.75" y="0.75" width="358.5" height="159.5" rx="9" fill="#151b23" stroke="#384453" stroke-width="1.5"/>
+  <g fill="none" stroke="#50e3ce" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(17 17) scale(.9)"><path d="M2 3h3l3 13h11l3-9H6M11 11h6"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></g>
+    <path d="M327 34l14-14m-12 0h12v12"/>
+  </g>
+  <text x="47" y="34" fill="#50e3ce" font-size="18" font-weight="700">Linkory Cloud</text>
+  <g fill="#ebf1f5" font-size="15">
+    <text x="18" y="61">Retail teams can ring up sales offline.</text>
+    <text x="18" y="82">When the connection returns, Linkory syncs</text>
+    <text x="18" y="103">each sale and flags stock changes for review.</text>
+  </g>
+  <path d="M18 119H342" stroke="#384453"/>
+  <text x="18" y="143" font-size="13" fill="#b4c1cd" letter-spacing="0.3">React · TypeScript · Express · MongoDB</text>
+  </g>
+</svg>
